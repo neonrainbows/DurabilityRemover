@@ -4,5 +4,5 @@
 ### Includes a blacklist.
 
 #### Config
-`items`
+`blacklist`
 >   A blacklist for items
